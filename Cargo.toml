@@ -51,7 +51,7 @@ ratatui = "0.26"
 crossterm = "0.27"
 
 # State management
-rand = "0.8"
+rand = "0.9"
 hex = "0.4"
 sha2 = "0.10"
 rusqlite = { version = "0.32", features = ["bundled"] }
