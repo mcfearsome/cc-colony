@@ -28,7 +28,7 @@ serde_json = "1.0"
 serde_yaml = "0.9"
 
 # Colored terminal output
-colored = "2.1"
+colored = "3.0"
 
 # Progress indicators
 indicatif = "0.17"
